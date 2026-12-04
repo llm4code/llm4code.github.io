@@ -12,6 +12,7 @@ permalink: /pc/
 - [Marcelo d'Amorim](https://damorim.github.io) (North Carolina State University, USA)
 - [Jiani Huang](https://www.cis.upenn.edu/~jianih/) (University of Pennsylvania, USA)
 - [Soha Hussein](https://sohah.github.io/) (Ain Shams University, Egypt)
+- [Bihui Jin](https://bihui-jin.github.io/) (University of Waterloo, Canada)
 - [Haonan Li](https://haonan.me/) (University of California, Riverside, USA)
 - [Yichen Li](https://yichenli00.github.io/) (Tencent, China)
 - [Zhenhao Li](https://ginolzh.github.io/) (York University, Canada)
