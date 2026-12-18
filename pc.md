@@ -8,6 +8,7 @@ permalink: /pc/
 
 - [Toufique Ahmed](https://toufiqueparag.github.io/toufique.github.io/) (IBM, USA)
 - [Jose Cambronero](https://www.josecambronero.com) (Google, USA)
+- [Ira Ceka](https://www.cs.columbia.edu/~iceka/) (Columbia University, USA)
 - [Yanju Chen](https://chyanju.github.io/) (University of California, San Diego, USA)
 - [Marcelo d'Amorim](https://damorim.github.io) (North Carolina State University, USA)
 - [Jiani Huang](https://www.cis.upenn.edu/~jianih/) (University of Pennsylvania, USA)
